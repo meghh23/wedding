@@ -1,0 +1,21 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   DROP YOUR MP3 FILE HERE                                    ║
+║                                                              ║
+║   File name must be:  wedding.mp3                            ║
+║                                                              ║
+║   Full path on your Mac:                                     ║
+║   /Users/meghpatel/wedding /public/music/wedding.mp3         ║
+║                                                              ║
+║   How to add it:                                             ║
+║   1. Open Finder                                             ║
+║   2. Press Cmd+Shift+G (Go to Folder)                        ║
+║   3. Paste: /Users/meghpatel/wedding /public/music           ║
+║   4. Copy your MP3 into this folder                          ║
+║   5. Rename it to wedding.mp3                                ║
+║   6. Restart: npm run dev                                    ║
+║                                                              ║
+║   Music plays automatically when the link opens (loops).     ║
+║   Use your phone volume buttons — no controls on screen.     ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
