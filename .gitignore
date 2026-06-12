@@ -42,3 +42,4 @@ next-env.d.ts
 
 # local rsvp data (optional - remove if you want to commit dev RSVPs)
 # data/rsvps.json
+.vercel
